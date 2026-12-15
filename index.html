@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Mohamed Nasr">
+  <title>Tech Store</title>
+  <link rel="icon" href="images.jfif">
+  <link rel="stylesheet" href="main.css">
+</head>
+
+<body>
+  <header>
+    <nav id="nav-bar">
+      <a href="#home">
+        <img id="logo-img" src="images.jfif" alt="TechStore logo">
+      </a>
+      <ul class="nav-links-container">
+
+        <li class="nav-links"> <a href="#home">Home</a></li>
+        <li class="nav-links"><a href="#products">Products</a> </li>
+        <li class="nav-links"><a href="#register">Register</a> </li>
+        <li class="nav-links"> <a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+  </header>
+
+  <main>
+    <section id="home">
+      <div id="home-container">
+        <div id="content-container">
+          <h1 class="content-card">Welcome To <span> TechStore </span></h1>
+          <p class="content-card">we are selling tech products like:</p>
+          <ul class="content-card">
+            <li>Headphones</li>
+            <li>Smartphones</li>
+            <li>Smartwatch</li>
+          </ul>
+          <a href="#products"> Browse products</a>
+        </div>
+
+        <img class="home-img" src="image 2.jfif" alt="">
+      </div>
+    </section>
+    <section id="products">
+      <h2 id="product-header">Our Products</h2>
+      <div id="products-container">
+        <article class="product-card">
+          <img class="img-product" src="headphones.jpg" alt="Headphones product">
+          <h3> Headphones</h3>
+          <p><strong>Price :</strong><span class="price-number">$40.00</span></p>
+          <button type="button">Add to Cart</button>
+
+          <details>
+            <summary>View Details</summary>
+
+            <p><b>Description : </b>Enjoy high-quality sound and deep bass.</p>
+
+            <h4><b>Specifications : </b></h4>
+            <ul>
+              <li>Bluetooth 5.3</li>
+              <li>30 hours battery life</li>
+              <li>USB-C charging</li>
+              <li>Noise cancellation</li>
+            </ul>
+          </details>
+        </article>
+        <article class="product-card">
+          <img class="img-product" src="smartwatch.jpg" alt="Headphones product">
+          <h3> Smartwatch</h3>
+          <p><strong>Price :</strong><span class="price-number">$40.00</span></p>
+          <button type="button">Add to Cart</button>
+
+          <details>
+            <summary>View Details</summary>
+
+            <p><b>Description : </b>Enjoy high-quality sound and deep bass.</p>
+
+            <h4><b>Specifications : </b></h4>
+            <ul>
+              <li>Bluetooth 5.3</li>
+              <li>30 hours battery life</li>
+              <li>USB-C charging</li>
+              <li>Noise cancellation</li>
+            </ul>
+          </details>
+        </article>
+
+        <article class="product-card">
+          <img class="img-product" src="smartphone.jpg" alt="Headphones product">
+          <h3> Smartphone</h3>
+          <p><strong>Price :</strong><span class="price-number">$40.00</span></p>
+          <button type="button">Add to Cart</button>
+
+          <details>
+            <summary>View Details</summary>
+
+            <p><b>Description : </b>Enjoy high-quality sound and deep bass.</p>
+
+            <h4><b>Specifications : </b></h4>
+            <ul>
+              <li>Bluetooth 5.3</li>
+              <li>30 hours battery life</li>
+              <li>USB-C charging</li>
+              <li>Noise cancellation</li>
+            </ul>
+          </details>
+        </article>
+      </div>
+    </section>
+
+    <section id="register">
+      <form id="register-form" action="index.html" method="post">
+        <fieldset>
+          <legend>Register</legend>
+
+          <div class="form-group">
+            <label for="name">Name :</label>
+            <input type="text" name="name" id="name" required placeholder="Enter your name">
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email :</label>
+            <input type="email" name="email" id="email" required placeholder="name@example.com">
+          </div>
+
+          <div class="form-group">
+            <label for="password">Password :</label>
+            <input type="password" name="password" id="password" minlength="8" maxlength="16" required
+              placeholder="Enter your password">
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Phone :</label>
+            <input type="tel" name="phone" id="phone" required placeholder="01XXXXXXXXX" pattern="01[0125][0-9]{8}">
+          </div>
+
+          <fieldset class="gender-group">
+            <legend>Gender</legend>
+
+            <div class="radio-options">
+              <div class="radio-option">
+                <input type="radio" name="gender" id="male" required value="Male">
+                <label for="male">Male</label>
+              </div>
+
+              <div class="radio-option">
+                <input type="radio" name="gender" id="female" required value="Female">
+                <label for="female">Female</label>
+              </div>
+            </div>
+          </fieldset>
+
+          <div class="form-group">
+            <label for="date">Date of birth :</label>
+            <input type="date" name="date" id="date" required>
+          </div>
+
+          <button type="submit" class="submit-btn">Register</button>
+
+        </fieldset>
+      </form>
+    </section>
+
+  </main>
+  <footer>
+    <section id="contact">
+      <div id="contact-container">
+      <h3>Contact Us:</h3>
+      <ul>
+        <li><strong>Email : </strong><a href="mailto:m7mednsr999@gmail.com">m7mednsr999@gmail.com</a></li>
+        <li><strong>Phone : </strong><a href="tel:+201062146490">+201062146490</a></li>
+        <li><strong>Address : </strong>
+          <address>Zagazig, Ashraqia</address>
+        </li>
+      </ul>
+      </div>
+    </section>
+  </footer>
+
+
+</body>
+
+</html>

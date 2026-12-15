@@ -1,0 +1,359 @@
+:root {
+  --primary-color: #0056d2;
+  --primary-dark: #083478;
+  --heading-color: #003b95;
+
+  --background-color: #ffffff;
+  --secondary-color: #f4f6f9;
+  --light-blue: #eaf0f8;
+
+  --border-color: #cbd5e1;
+
+  --text-color: #111827;
+  --muted-text: #64748b;
+}
+* {
+  box-sizing: border-box;
+  
+}
+body {
+  margin: 0;
+  background-color: var(--background-color);
+  font-size: 1rem;
+  font-family: sans-serif;
+  color: var(--text-color);
+  
+  
+}
+#nav-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+  border-bottom: 2px var(--primary-color) solid;
+}
+.nav-links-container {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+  font-size: 1.25rem;
+  margin: 0;
+  padding: 0;
+}
+.nav-links a {
+  display: inline-block;
+  text-decoration: none;
+  padding: 10px;
+  color: inherit;
+  border-radius: 10px;
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+}
+.nav-links a:hover {
+  background-color: var(--primary-color);
+  color: var(--light-blue);
+}
+#logo-img {
+  max-width: 60px;
+  height: auto;
+  display: block;
+}
+#home-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  font-size: 1.5rem;
+  border-bottom: 2px var(--primary-color) solid;
+}
+#content-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+.content-card {
+  margin: 0;
+  padding: 0;
+}
+
+.content-card span {
+  color: var(--heading-color);
+}
+#content-container a {
+  background-color: var(--primary-color);
+  color: var(--light-blue);
+  font-size: 1.25rem;
+  padding: 10px;
+  text-decoration: none;
+  border-radius: 10px;
+  transition: background-color 0.3s ease;
+}
+h1.content-card {
+  font-size: 2.5rem;
+}
+p.content-card,
+ul.content-card {
+  font-size: 1.5rem;
+}
+#content-container a:hover {
+  background-color: var(--primary-dark);
+}
+
+.home-img {
+  width: 40%;
+  height: auto;
+  display: block;
+}
+#product-header {
+  font-size: 2.5rem;
+  padding: 1rem;
+  color: var(--heading-color);
+  text-align: center;
+}
+#products-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 1rem;
+  border-bottom: 2px var(--primary-color) solid;
+}
+.product-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  flex: 1 1 250px;
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  padding: 1rem;
+  gap: 1rem;
+}
+.product-card > h3 {
+  background-color: var(--light-blue);
+  width: 80%;
+  text-align: center;
+  padding: 5px;
+  border-radius: 10px;
+  font-size: 1.5rem;
+  margin: 0;
+}
+.product-card > p {
+  font-size: 1.25rem;
+  margin: 0;
+}
+.price-number {
+  color: var(--primary-color);
+  font-weight: bold;
+}
+.product-card > button {
+  color: var(--light-blue);
+  background-color: var(--primary-color);
+  cursor: pointer;
+  padding: 0.75rem 1rem;
+  border-radius: 10px;
+  width: 60%;
+  transition: background-color 0.3s ease;
+  font-size: 1rem;
+  border: none;
+}
+.product-card > button:hover {
+  background-color: var(--primary-dark);
+}
+
+.product-card details[open] {
+  background-color: var(--light-blue);
+  margin: 0;
+  border-radius: 10px;
+}
+.product-card details[open] summary {
+  opacity: 0.8;
+}
+.product-card details[open] p,
+.product-card details[open] h4 {
+  padding: 0.5rem 0.5rem 0 0.5rem;
+  margin: 0;
+}
+.product-card details ul {
+  margin: 0;
+  padding: 0.5rem 2rem 1rem;
+}
+.product-card summary {
+  text-align: center;
+  font-weight: bold;
+  padding: 10px;
+  background-color: var(--border-color);
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.img-product {
+  width: 80%;
+  height: clamp(150px, 20vw, 250px);
+  object-fit: contain;
+}
+
+#register-form {
+  display: flex;
+  justify-content: center;
+  padding: 1rem;
+  border-bottom: 2px var(--primary-color) solid;
+}
+
+#register-form > fieldset {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 100%;
+  max-width: 800px;
+  min-width: 0;
+  margin: 0;
+  padding: 1rem;
+  border: 2px var(--border-color) solid;
+  border-radius: 10px;
+}
+
+#register-form > fieldset > legend {
+  font-size: 2.5rem;
+  font-weight: bold;
+  text-align: center;
+  color: var(--primary-color);
+}
+
+.form-group {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+}
+
+.form-group label {
+  flex: 0 0 25%;
+  font-size: 1.25rem;
+  font-weight: bold;
+  white-space: nowrap;
+  
+}
+
+.form-group input {
+  flex: 1 ;
+  padding: 0.75rem;
+  font-size: 1rem;
+  border: 2px var(--border-color) solid;
+  border-radius: 10px;
+}
+
+.gender-group {
+  border: 2px var(--border-color) solid;
+  border-radius: 10px;
+}
+.gender-group legend {
+  font-weight: bold;
+}
+
+.radio-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.radio-option {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.radio-option input {
+  cursor: pointer;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: none;
+  background-color: var(--primary-color);
+  color: var(--light-blue);
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+}
+
+.submit-btn:hover {
+  background-color: var(--primary-dark);
+}
+
+#contact-container{
+  color: var(--light-blue);
+  background-color: var(--primary-dark);
+  padding: 1rem 2rem;
+  
+}
+#contact-container a {
+  color: inherit;
+}
+
+
+
+
+
+/* Tablet */
+@media (max-width: 1023px) {
+  h1.content-card {
+    font-size: 2rem;
+  }
+
+  p.content-card,
+  ul.content-card {
+    font-size: 1.25rem;
+  }
+}
+
+/* Mobile  */
+@media (max-width: 767px) {
+  #nav-bar {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  .nav-links-container {
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    justify-content: center;
+    font-size: 1rem;
+  }
+  .nav-links a {
+    padding: 8px;
+  }
+  #home-container {
+    flex-direction: column;
+    text-align: center;
+    gap: 2rem;
+  }
+
+  h1.content-card {
+    font-size: 1.75rem;
+  }
+
+  p.content-card,
+  ul.content-card {
+    font-size: 1rem;
+  }
+
+  #content-container a {
+    font-size: 1rem;
+  }
+
+  .home-img {
+    width: 80%;
+  }
+  .form-group{
+    flex-direction: column;
+  }
+  
+ 
+}
